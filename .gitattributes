@@ -1,0 +1,15 @@
+# The DASM companion headers (vcs.h, macro.h) are third-party files, not
+# this project's source. Excluding them keeps GitHub's language stats
+# from counting them as C/C++ headers.
+*.h linguist-vendored
+*.h linguist-detectable=false
+
+# The book's source is 6502 assembly.
+*.asm linguist-language=Assembly
+
+# The reference manuals are third-party documents.
+"ATARI Manuals & Notes/**" linguist-vendored
+"ATARI Manuals & Notes/**" linguist-detectable=false
+
+# The book's prose is documentation.
+*.md linguist-documentation
